@@ -1,7 +1,5 @@
 Today's Learning:
 ---
-
-# AWS Learning Log
 ## Date: Dec 18, 2026
 
 ## Topics Covered
